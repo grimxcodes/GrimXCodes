@@ -1,6 +1,6 @@
 ![logo](https://github.com/grimxcodes/GrimXCodes/blob/main/1000013756%20(1).png)
 # 💫 About Me:
-I'm currently working on : GrimX LLM Model<br>I'm currently learning : Advanced Python, Ai & Ml , LLM Model And Many More.
+I'm currently working on : Riven Programming language, Kaizor Os, GrimX LLM Model<br>I'm currently learning : C++ , c and java, Advanced Python, Ai & Ml , LLM Model And Many More.
 
 
 ## 🌐 Socials:
